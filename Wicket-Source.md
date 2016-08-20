@@ -1,5 +1,7 @@
 August 2016:  The wicket-source project has been unattended for a while - I'm working on reviving it, updating to all the latest related software, and trying to publish signed plugins to the various app & plugin stores.  It has had less attention because I don't use wicket daily anymore.  But I'd like to keep the project alive.  - Jenny
 
+New package name will be `com.github.jennybrown8.wicketsource` once the refactor is complete.
+
 Here are the prior docs.  These may be updated as I get the various components working well again.
 
 ------

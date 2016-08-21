@@ -1,4 +1,4 @@
-# About Wicket-Source and SourceOpener
+# About Wicket-Source and Wicket Source Opener
 
 **Wicket-source shows wicket component origin locations in source code, in an html attribute, speeding the modification of existing wicket pages.**
 
@@ -9,7 +9,7 @@ There are three parts.
 
 1. Maven Module for wicket called "wicket-source" - records where in the code each component is constructed. Adds an HTML attribute.
 2. Browser Extension "WicketSource" - displays html attribute and lets you click to open. Available for Firefox+Firebug and for Chrome.
-3. Eclipse plugin "Source Opener" - listens for clicks from browser and opens the file to that line.
+3. Eclipse plugin "Wicket Source Opener" - listens for clicks from browser and opens the file to that line.
 
 
 ## Wicket Module wicket-source
@@ -85,9 +85,9 @@ That last step is the security checker.  WicketSource plugin reads the web page 
 
 ![Chrome with WicketSource demo open](https://github.com/downloads/42Lines/wicket-source/chrome_ws.png)
 
-## SourceOpener Eclipse Plug-in for Eclipse Indigo
+## Wicket Source Opener Eclipse Plug-in for Eclipse Indigo
 
-The SourceOpener plugin for Eclipse is the final step. 
+The Wicket Source Opener plugin for Eclipse is the final step. 
 
 **To install**, copy the **net.ftlines.wicketsource.sourceopener_VERSION.jar** from the [Downloads](https://github.com/42Lines/wicket-source/downloads) area of this github project, into your **\eclipse\dropins\** folder and restart Eclipse.  Then go to the menu "Window", "Show View", "Other", "Source Opener", "Recent File Locations", and put the resulting tab wherever you like.
 
@@ -97,7 +97,7 @@ Eclipse will open directly to the line in the Java file when it receives the cli
 
 ![Eclipse Screenshot with WicketSource demo open](https://github.com/downloads/42Lines/wicket-source/eclipse_screenshot.png)
 
-WicketSource for browsers and SourceOpener for Eclipse communicate across a port. You can set a different port through the preferences (make sure they both match!) and optionally require a password as well.
+WicketSource for browsers and Wicket Source Opener for Eclipse communicate across a port. You can set a different port through the preferences (make sure they both match!) and optionally require a password as well.
 
 You can also stop and start the listener in Eclipse (red square to stop, green play button to start). It will pick up preference changes automatically, so you may never need to manually stop or start it.
 

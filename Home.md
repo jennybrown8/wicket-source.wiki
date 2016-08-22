@@ -40,13 +40,13 @@ they were created from.
 The web browser extension borrows from Inspect behavior to give you a right-side pane 
 with a clickable link.
 
-![WicketSource Chrome](wicketsource-chrome.png "WicketSource Chrome")
+![WicketSource Chrome](https://github.com/jennybrown8/wicket-source/raw/master/docs/screenshots/wicketsource-chrome.png)
 
 Clicking the link takes you to your open Eclipse workspace, where the Eclipse plugin searches for
 matching source code and opens it to the right line.  (You do have to Show View > Wicket Source Opener > Wicket Source
 Opener before this behavior will work.)
 
-![WicketSource Eclipse](wicketsource-eclipse.png "WicketSource Eclipse")
+![WicketSource Eclipse](https://github.com/jennybrown8/wicket-source/raw/master/docs/screenshots/wicketsource-eclipse.png)
 
 
 ## Wicket Module wicket-source

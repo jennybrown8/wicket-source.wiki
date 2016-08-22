@@ -25,16 +25,28 @@ https://github.com/jennybrown8/wicket-source/issues
 
 # About Wicket-Source and Wicket Source Opener
 
-**Wicket-source shows wicket component origin locations in source code, in an html attribute, speeding the modification of existing wicket pages.**
+**Wicket-source shows wicket component origin locations in source code, in an html attribute, 
+speeding the modification of existing wicket pages.**
 
+It lets you Inspect-Element from your web browser, click on a link in a Firebug sidebar, 
+and then Eclipse opens the Java source code to the location of that wicket component.  It is 
+meant primarily as a wicket developer tool.
 
-It lets you Inspect-Element from your web browser, click on a link in a Firebug sidebar, and then Eclipse opens the Java source code to the location of that wicket component.  It is meant primarily as a wicket developer tool.
+The server-side component adds an attribute to wicket component html tags, specifying the file and line 
+they were created from.
 
-There are three parts.
+![WicketSource HTML Attribute](wicketsource-html.png "WicketSource HTML Attribute")
 
-1. Maven Module for wicket called "wicket-source" - records where in the code each component is constructed. Adds an HTML attribute.
-2. Browser Extension "WicketSource" - displays html attribute and lets you click to open. Available for Firefox+Firebug and for Chrome.
-3. Eclipse plugin "Wicket Source Opener" - listens for clicks from browser and opens the file to that line.
+The web browser extension borrows from Inspect behavior to give you a right-side pane 
+with a clickable link.
+
+![WicketSource Chrome](wicketsource-chrome.png "WicketSource Chrome")
+
+Clicking the link takes you to your open Eclipse workspace, where the Eclipse plugin searches for
+matching source code and opens it to the right line.  (You do have to Show View > Wicket Source Opener > Wicket Source
+Opener before this behavior will work.)
+
+![WicketSource Eclipse](wicketsource-eclipse.png "WicketSource Eclipse")
 
 
 ## Wicket Module wicket-source

@@ -1,12 +1,23 @@
-August 2016:  The wicket-source project has been unattended for a while - I'm working on reviving it, updating to all the latest related software, and trying to publish signed plugins to the various app & plugin stores.  It has had less attention because I don't use wicket daily anymore.  But I'd like to keep the project alive.  - Jenny
+August 2016:  The wicket-source project has been unattended for a while - I'm working on 
+reviving it, updating to all the latest related software.
 
-New package name will be `com.github.jennybrown8.wicketsource` once the refactor is complete.
+Chrome plugin is updated in the web store, and should work right again.
 
-Here are the prior docs.  These may be updated as I get the various components working well again.
+Eclipse plugin is [downloadable as binary jar](https://github.com/jennybrown8/binaries/raw/master/wicket-source-opener/com.github.jennybrown8.wicketsourceopener-7.4.0.1-eclipse-neon.jar) 
+which goes into your Eclipse dropins folder.  (Eclipse Marketplace is still too difficult to 
+figure out, with self-hosting and all.)  
+
+Firefox plugin is dead.  It requires a rewrite from scratch once Firebug 3 releases and the Web Extensions
+API is stable and sufficient.
+
+Wicket Application plugin update is still pending, although the existing older one for Wicket 7 should 
+still work fine under the old name.
+
+New package name is `com.github.jennybrown8.wicketsource` 
 
 ------
 
-# About Wicket-Source and SourceOpener
+# About Wicket-Source and Wicket Source Opener
 
 **Wicket-source shows wicket component origin locations in source code, in an html attribute, speeding the modification of existing wicket pages.**
 
@@ -17,7 +28,7 @@ There are three parts.
 
 1. Maven Module for wicket called "wicket-source" - records where in the code each component is constructed. Adds an HTML attribute.
 2. Browser Extension "WicketSource" - displays html attribute and lets you click to open. Available for Firefox+Firebug and for Chrome.
-3. Eclipse plugin "Source Opener" - listens for clicks from browser and opens the file to that line.
+3. Eclipse plugin "Wicket Source Opener" - listens for clicks from browser and opens the file to that line.
 
 
 ## Wicket Module wicket-source
@@ -61,19 +72,10 @@ If you need to track a snapshot release for bug fixes, the snapshot repo is:
 
 and the current snapshot version as of Feb 2012 is `6.0.0.9-SNAPSHOT`
 
-## WicketSource Firebug Extension for Firefox 7+
-
-This is a Firebug extension, so yes, you need [Firebug](http://getfirebug.com/) as well.
-
-The [WicketSource](https://github.com/downloads/42Lines/wicket-source/wicketsource@gmail.com.xpi) (click to install) firebug extension lets you inspect an element and request that the file be opened in Eclipse.
-
-Inspect an element with Firebug, and then go to the WicketSource sidebar pane to see where in the Java code its Wicket component was created. Click the hyperlink to send a request to Eclipse to open the file (you'll need the Eclipse plug-in below for that to work).
-
-![Firefox with WicketSource demo open](https://github.com/downloads/42Lines/wicket-source/firefox_screenshot.png)
-
 ## WicketSource Chrome Extension
 
-Chrome extension is compatible with Chrome 18 and later.  Just like the FireBug extension, the Chrome extension hangs off of "inspect element" and adds its own panel to the tool area.
+Chrome extension is compatible with Chrome 18 and later.  The Chrome extension hangs off of "inspect element" and 
+adds its own panel to the tool area.
 
 The BEST way to install is through the Chrome Web Store, here:
 
@@ -81,33 +83,24 @@ https://chrome.google.com/webstore/search/WicketSource
 
 Uninstall/delete your existing version of the plugin before installing from the web store.
 
----
-If for some reason that is taken down, or you want the older version of the plugin, you can still install from the Downloads area.  But Chrome has recently changed their extension installation options.  You can no longer install directly from a web page on github (or any third party website), for security reasons. If you choose to use it, here's how.
+## Wicket Source Opener Eclipse Plug-in for Eclipse Neon
 
-1. Download the crx file from my github Downloads area. Save it to your local computer as a file.
-2. In Chrome, open the Settings / Extensions page.
-3. Drag and drop the crx file onto the Extensions page.
-4. Grant it access to read your web sites, and then it will work.
+The WicketSourceOpener plugin for Eclipse is the final step. 
 
-That last step is the security checker.  WicketSource plugin reads the web page to scan for wicketsource="*" in html tags.  Assuming you have the valid plugin from me, that's the only thing it actually uses. If you have doubts, you can unpack the extension and examine the javascript source.
+**To install**, download the jar from the link above, and place it in your Eclipse dropins folder.  The location
+varies depending on your OS; google search "eclipse dropins folder location" for hints.
 
-![Chrome with WicketSource demo open](https://github.com/downloads/42Lines/wicket-source/chrome_ws.png)
+The listener starts up by default, so it should be usable immediately. The first open-file click from Firefox will be slow 
+while the Eclipse search engine initializes; the rest should be quite fast.
 
-## SourceOpener Eclipse Plug-in for Eclipse Indigo
+Eclipse will open directly to the line in the Java file when it receives the click from your browser. 
+To reopen a line, double-click any item in the "Recent File Locations" tab.
 
-The SourceOpener plugin for Eclipse is the final step. 
+WicketSource for browsers and WicketSourceOpener for Eclipse communicate across a port. You can set a different port 
+through the preferences (make sure they both match!) and optionally require a password as well.
 
-**To install**, copy the **net.ftlines.wicketsource.sourceopener_VERSION.jar** from the [Downloads](https://github.com/42Lines/wicket-source/downloads) area of this github project, into your **\eclipse\dropins\** folder and restart Eclipse.  Then go to the menu "Window", "Show View", "Other", "Source Opener", "Recent File Locations", and put the resulting tab wherever you like.
-
-The listener starts up by default, so it should be usable immediately. The first open-file click from Firefox will be slow  while the Eclipse search engine initializes; the rest should be quite fast.
-
-Eclipse will open directly to the line in the Java file when it receives the click from Firefox.  To reopen a line, double-click any item in the "Recent File Locations" tab.
-
-![Eclipse Screenshot with WicketSource demo open](https://github.com/downloads/42Lines/wicket-source/eclipse_screenshot.png)
-
-WicketSource for browsers and SourceOpener for Eclipse communicate across a port. You can set a different port through the preferences (make sure they both match!) and optionally require a password as well.
-
-You can also stop and start the listener in Eclipse (red square to stop, green play button to start). It will pick up preference changes automatically, so you may never need to manually stop or start it.
+You can also stop and start the listener in Eclipse (red square to stop, green play button to start). It will 
+pick up preference changes automatically, so you may never need to manually stop or start it.
 
 Enjoy!
 

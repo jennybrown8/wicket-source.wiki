@@ -113,6 +113,7 @@ Uninstall/delete your existing version of the plugin before installing from the 
 The WicketSourceOpener plugin for Eclipse is the final step. 
 
 [Download as a binary jar](https://github.com/jennybrown8/binaries/raw/master/wicket-source-opener/com.github.jennybrown8.wicketsourceopener-7.4.0.1-eclipse-neon.jar) 
+
 To install, download the jar, and place it in your Eclipse dropins folder.  The location of the dropins folder
 varies depending on your OS; google search "eclipse dropins folder location" for hints.
 

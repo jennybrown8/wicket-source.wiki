@@ -35,7 +35,7 @@ meant primarily as a wicket developer tool.
 The server-side component adds an attribute to wicket component html tags, specifying the file and line 
 they were created from.
 
-![WicketSource HTML Attribute](https://github.com/jennybrown8/wicket-source.wiki/raw/master/wicket-source.wiki/wicketsource-html.png "WicketSource HTML Attribute")
+![WicketSource HTML Attribute](https://github.com/jennybrown8/wicket-source/raw/master/docs/screenshots/wicketsource-html.png)
 
 The web browser extension borrows from Inspect behavior to give you a right-side pane 
 with a clickable link.

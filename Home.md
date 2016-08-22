@@ -102,11 +102,10 @@ If you need to track a snapshot release for bug fixes, the snapshot repo is:
 Chrome extension is compatible with Chrome 48 and later.  The Chrome extension hangs off of "inspect element" and 
 adds its own panel to the tool area.
 
-The BEST way to install is through the Chrome Web Store, here:
+Install through the Chrome Web Store, here:
 
 https://chrome.google.com/webstore/search/WicketSource
 
-Uninstall/delete your existing version of the plugin before installing from the web store.
 
 ## Wicket Source Opener Eclipse Plug-in for Eclipse Neon
 

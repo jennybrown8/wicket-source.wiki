@@ -29,7 +29,7 @@ https://github.com/jennybrown8/wicket-source/issues
 **Wicket-source shows wicket component origin locations in source code, in an html attribute, 
 speeding the modification of existing wicket pages.**
 
-It lets you Inspect-Element from your web browser, click on a link in a Firebug sidebar, 
+It lets you Inspect-Element from your web browser, click on a link in a browser sidebar, 
 and then Eclipse opens the Java source code to the location of that wicket component.  It is 
 meant primarily as a wicket developer tool.
 

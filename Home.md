@@ -121,7 +121,7 @@ The listener starts up by default, so it should be usable immediately. The first
 while the Eclipse search engine initializes; the rest should be quite fast.
 
 Eclipse will open directly to the line in the Java file when it receives the click from your browser. 
-To reopen a line, double-click any item in the "Recent File Locations" tab.
+To reopen a line, double-click any item in the "Wicket Source Opener" tab.
 
 WicketSource for browsers and WicketSourceOpener for Eclipse communicate across a port. You can set a different port 
 through the preferences (make sure they both match!) and optionally require a password as well.

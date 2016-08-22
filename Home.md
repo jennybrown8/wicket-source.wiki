@@ -99,7 +99,7 @@ If you need to track a snapshot release for bug fixes, the snapshot repo is:
 
 ## WicketSource Chrome Extension
 
-Chrome extension is compatible with Chrome 18 and later.  The Chrome extension hangs off of "inspect element" and 
+Chrome extension is compatible with Chrome 48 and later.  The Chrome extension hangs off of "inspect element" and 
 adds its own panel to the tool area.
 
 The BEST way to install is through the Chrome Web Store, here:

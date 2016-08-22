@@ -3,7 +3,7 @@ reviving it, updating to all the latest related software.
 
 Chrome plugin is updated in the web store, and should work right again.
 
-Eclipse plugin is [downloadable as binary jar](https://github.com/jennybrown8/binaries/raw/master/wicket-source-opener/com.github.jennybrown8.wicketsourceopener-7.4.0.1-eclipse-neon.jar) 
+Eclipse plugin is updated for Eclipse Neon, and is [downloadable as a binary jar](https://github.com/jennybrown8/binaries/raw/master/wicket-source-opener/com.github.jennybrown8.wicketsourceopener-7.4.0.1-eclipse-neon.jar) 
 which goes into your Eclipse dropins folder.  (Eclipse Marketplace is still too difficult to 
 figure out, with self-hosting and all.)  
 

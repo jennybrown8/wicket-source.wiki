@@ -35,17 +35,20 @@ meant primarily as a wicket developer tool.
 The server-side component adds an attribute to wicket component html tags, specifying the file and line 
 they were created from.
 
+HTML
 ![WicketSource HTML Attribute](https://github.com/jennybrown8/wicket-source/raw/master/docs/screenshots/wicketsource-html.png)
 
 The web browser extension borrows from Inspect behavior to give you a right-side pane 
 with a clickable link.
 
+Chrome
 ![WicketSource Chrome](https://github.com/jennybrown8/wicket-source/raw/master/docs/screenshots/wicketsource-chrome.png)
 
 Clicking the link takes you to your open Eclipse workspace, where the Eclipse plugin searches for
 matching source code and opens it to the right line.  (You do have to Show View > Wicket Source Opener > Wicket Source
 Opener before this behavior will work.)
 
+Eclipse
 ![WicketSource Eclipse](https://github.com/jennybrown8/wicket-source/raw/master/docs/screenshots/wicketsource-eclipse.png)
 
 

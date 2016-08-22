@@ -11,9 +11,15 @@ Firefox plugin is dead.  It requires a rewrite from scratch once Firebug 3 relea
 API is stable and sufficient.
 
 Wicket Application plugin update is still pending, although the existing older one for Wicket 7 should 
-still work fine under the old name.
+still work fine under the older `net.ftlines.wicket-source` name.
 
 New package name is `com.github.jennybrown8.wicketsource` 
+
+We currently have two issue trackers, due to the forked project.
+
+https://github.com/42Lines/wicket-source/issues
+
+https://github.com/jennybrown8/wicket-source/issues
 
 ------
 

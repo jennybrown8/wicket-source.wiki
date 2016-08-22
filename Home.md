@@ -3,7 +3,8 @@ reviving it, updating to all the latest related software.
 
 Chrome plugin is updated in the web store, and should work right again.
 
-Eclipse plugin is updated for Eclipse Neon, and is [downloadable as a binary jar](https://github.com/jennybrown8/binaries/raw/master/wicket-source-opener/com.github.jennybrown8.wicketsourceopener-7.4.0.1-eclipse-neon.jar) 
+Eclipse plugin is updated for Eclipse Neon, and is 
+[downloadable as a binary jar](https://github.com/jennybrown8/binaries/raw/master/wicket-source-opener/com.github.jennybrown8.wicketsourceopener-7.4.0.1-eclipse-neon.jar) 
 which goes into your Eclipse dropins folder.  (Eclipse Marketplace is still too difficult to 
 figure out, with self-hosting and all.)  
 
@@ -111,7 +112,8 @@ Uninstall/delete your existing version of the plugin before installing from the 
 
 The WicketSourceOpener plugin for Eclipse is the final step. 
 
-**To install**, download the jar from the link above, and place it in your Eclipse dropins folder.  The location
+[Download as a binary jar](https://github.com/jennybrown8/binaries/raw/master/wicket-source-opener/com.github.jennybrown8.wicketsourceopener-7.4.0.1-eclipse-neon.jar) 
+To install, download the jar, and place it in your Eclipse dropins folder.  The location of the dropins folder
 varies depending on your OS; google search "eclipse dropins folder location" for hints.
 
 The listener starts up by default, so it should be usable immediately. The first open-file click from Firefox will be slow 

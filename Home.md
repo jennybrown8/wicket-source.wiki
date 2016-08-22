@@ -55,9 +55,10 @@ Eclipse
 
 ## Wicket Module wicket-source
 
-Versioning of everything is based off of Wicket version ala wicketstuff's recommendations.  So, the following resources are matched to the 1.5.x version of Wicket.  
+Versioning of everything is based off of Wicket version ala wicketstuff's recommendations.  
 
-The module wicket-source plugs in to your Wicket application to record the class and line number where each component is created. It produces an html attribute on each dom node, like so:   `wicketsource="net.ftlines.wicketsource.demo:HomePage.java:59" `
+The module wicket-source plugs in to your Wicket application to record the class and line number 
+where each component is created. It produces an html attribute on each dom node, like so:   `wicketsource="net.ftlines.wicketsource.demo:HomePage.java:59" `
 
 Maven dependency for Wicket 7:
 

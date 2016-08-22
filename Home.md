@@ -96,7 +96,6 @@ If you need to track a snapshot release for bug fixes, the snapshot repo is:
 
      https://oss.sonatype.org/content/repositories/snapshots/
 
-and the current snapshot version as of Feb 2012 is `6.0.0.9-SNAPSHOT`
 
 ## WicketSource Chrome Extension
 

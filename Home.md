@@ -130,8 +130,17 @@ pick up preference changes automatically, so you may never need to manually stop
 
 Enjoy!
 
+## IDE port for NetBeans
+Joachim Rohde ported the IDE plugin to NetBeans.  Thanks!!
+
+NBWicketSourcePlugin is a NetBeans plugin that works with the Wicket-Source browser extension.
+
+https://github.com/JoachimRohde/NBWicketSourcePlugin
+
 ## IDE port for Intellij
-George Armhold ported the IDE plugin.  Thanks!!  He says:
+George Armhold ported the IDE plugin to IntelliJ.  Thanks!!  
+
+He says:
 
 I just whipped up a plugin for Intellij.  It might not be publicly available until they have a chance to review it, but here's the link: http://plugins.intellij.net/plugin/?idea&id=6846
 

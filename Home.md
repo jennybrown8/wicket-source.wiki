@@ -1,3 +1,5 @@
+December 2021: With the log4j2 vulnerability recently discovered, I got poked to release an updated version of this library, compatible with Wicket 9 as well.  Working on it.  Seems like the upgrade is going fine.  I'm not regularly maintaining this, but I will try to release versions once in a while when there's need/interest.  At this point, the Chrome extension is likely to have issues in a bit as they tighten the policies on what can be on the Chrome extension store.  The Eclipse extension hasn't been touched in quite a while and may not match the Eclipse API anymore.  I don't actually use this tool for work anymore, so I haven't had a reason to keep it updated.  Others are welcome to contribute changes, though.
+
 August 2016:  The wicket-source project has been unattended for a while - I'm working on 
 reviving it, updating to all the latest related software.
 
